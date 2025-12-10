@@ -69,9 +69,36 @@ output/
       page2.html.md
 ```
 
+## Testing
+
+Run the test suite using pytest:
+
+```bash
+# Install dev dependencies (includes pytest)
+uv sync --group dev
+
+# Run all tests
+uv run pytest
+
+# Run with verbose output
+uv run pytest -v
+
+# Run a specific test file
+uv run pytest tests/test_scraper.py
+```
+
+The test suite includes:
+- Unit tests for the `DocumentationScraper` class
+- Tests for glob pattern expansion
+- Tests for HTML to markdown conversion
+- Tests for error handling
+- CLI interface tests
+
+All tests use mocking to avoid actual network requests.
+
 ## Requirements
 
-- Python 3.7+
+- Python 3.12+
 - beautifulsoup4
 - pyyaml
 - markdownify
