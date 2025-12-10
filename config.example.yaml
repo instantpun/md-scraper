@@ -1,0 +1,15 @@
+# Example configuration file for the documentation scraper
+# 
+# The 'urls' key contains a list of URLs to scrape.
+# You can use glob patterns like * and ** in the path portion of URLs.
+# 
+# Examples:
+#   - https://example.com/docs/page.html
+#   - https://example.com/docs/*.html
+#   - https://example.com/docs/**/*.html
+
+urls:
+  - https://example.com/documentation/index.html
+  - https://docs.example.com/api/*.html
+  # Add more URLs here
+
